@@ -30,6 +30,6 @@ The launcher runs upstream's `main.py` under uvicorn, bound to `RAG_HOST`/`RAG_P
 
 ## Versions
 
-`version` is a datestamp (`0-unstable-2026-09-24` style), not an upstream release number: this producer follows upstream's `main` branch rather than its tagged releases, and a datestamp does not identify code on its own. `pin.nix` names the commit it resolves to, and your own lock on a producer commit is what pins an exact upstream revision.
+`version` is a datestamp-style string, not an upstream release number: this producer follows upstream's `main` branch rather than tagged releases. `pin.nix` names the commit it resolves to, and your own lock on a producer commit pins an exact upstream revision.
 
 See [LICENSE.md](LICENSE.md) for licensing and copyright, and [NOTICE.md](NOTICE.md) for the terms of upstream and distributed artifacts.
